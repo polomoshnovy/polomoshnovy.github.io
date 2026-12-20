@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kirten-po.github.io/sitemap.xml
