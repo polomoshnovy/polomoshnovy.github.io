@@ -80,6 +80,18 @@ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/sv
 .glab{font:10.5px var(--ui);fill:var(--muted)}.rlab{font:italic 11px var(--body);fill:var(--river)}
 .halo{paint-order:stroke;stroke:var(--land);stroke-width:3.2px;stroke-linejoin:round}
 .sea-lab{font:italic 12px var(--body);fill:var(--muted);letter-spacing:.08em}
+
+.gen-legend{display:flex;flex-wrap:wrap;gap:6px 22px;margin:4px 0 14px;font:14px/1.4 var(--ui);color:var(--muted)}
+.gen-legend span{display:inline-flex;align-items:center;gap:8px}
+.gen-legend svg{width:38px;height:10px;flex:none;overflow:visible}
+.gen-legend .lp{color:var(--accent)}.gen-legend .lh{color:var(--cinnabar)}
+.gen-lead{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:12px 24px;margin:18px 0 26px;padding:0;list-style:none}
+.gen-lead li{border-top:2px solid var(--rule);padding:10px 0 0;font:15px/1.5 var(--ui);color:var(--muted)}
+.gen-lead b{display:block;font:600 19px/1.25 var(--display);color:var(--ink);margin-bottom:4px}
+.gen-lead .st{font:700 12px var(--ui);letter-spacing:.04em;color:var(--accent)}
+table.kin td:first-child{min-width:9.5em}table.kin td:nth-child(2){min-width:7em}
+.kin .st-p{color:var(--accent);font-weight:700}.kin .st-v{color:var(--ink)}.kin .st-h{color:var(--cinnabar)}
+.trail-k.mut path{stroke:var(--cinnabar)}.trail-k.mut text{fill:var(--cinnabar)}
 /* Северный архив */
 :root,:root:not([data-theme=dark]){
  --paper:#f9f6ec;--card:#fffdf6;--ink:#18392f;--accent:#205847;--muted:#60695d;--rule:#d8d4c3;--cinnabar:#a44829;--chip:#ebe9dc;
