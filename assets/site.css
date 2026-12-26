@@ -180,6 +180,8 @@ h1{font-size:min(7.15vw,148px);line-height:1.08;letter-spacing:-.06em;margin:.11
 .tl .t{font:400 clamp(16px,1.23vw,22px)/1.52 var(--body)}
 .endword{white-space:nowrap}
 .st{font-size:10px;padding:0 4px;line-height:1.4;vertical-align:2px}
+/* частность в скобках после официального названия события */
+.ev-in{font-weight:400;opacity:.86}
 .meta{border-block:1px solid var(--rule);margin:18px 0 60px;padding:0 0 0}
 summary{cursor:pointer;list-style:none;font:500 15px var(--ui);padding:16px 0;color:var(--muted)}
 summary:before{content:"+";display:inline-block;margin-right:12px;color:var(--cinnabar);font-size:20px;transition:transform .3s}
@@ -1675,10 +1677,10 @@ section.film:not(#summary){--gold:#ecc98a;--accent:#ffd68f;--sh:calc(100vh - var
 .shot-in{position:relative;z-index:1;padding:46vh var(--px) 96px;max-width:calc(clamp(540px,43vw,700px) + 2*var(--px))}
 .shot-snow,.shot-lights{background:linear-gradient(#0b1119,#26313f 46%,#4a596b 62%,#1b2430)}.shot-lights{background:#07080c}
 .shot-snow .shot-in,.shot-lights .shot-in{padding-top:110px;max-width:none}.shot-snow .shot-in>:not(svg),.shot-lights .shot-in>:not(svg){max-width:clamp(540px,43vw,700px)}
-.film h3{margin:0 0 24px;font:600 clamp(38px,4.7vw,80px)/1.01 var(--display);color:var(--gold);letter-spacing:-.014em;text-wrap:balance;text-shadow:0 2px 26px #000a}
+.film h3{margin:0 0 24px;font:600 clamp(34px,3.9vw,66px)/1.03 var(--display);color:var(--gold);letter-spacing:-.014em;text-wrap:balance;text-shadow:0 2px 26px #000a}
 .film h4{margin:38px 0 12px;font:600 clamp(20px,1.5vw,25px)/1.2 var(--display);color:#d9c39a}
 .film p{margin:24px 0 0;font:400 17px/1.62 var(--body);text-shadow:0 1px 10px #000c}
-.film p.big{font-size:clamp(20px,1.68vw,26px);line-height:1.46}.film h3+p{margin-top:0}
+.film p.big{font-size:clamp(20px,1.68vw,26px);line-height:1.46}.film h3+p{margin-top:0}.film .shot-sub{margin:-8px 0 26px;font:italic 400 clamp(22px,2vw,32px)/1.28 var(--body);color:#ead5a6;text-shadow:0 2px 14px #000}
 .film .shot-cap{margin-top:34px;font:400 14px/1.45 var(--ui);color:#c3b493}
 .film .shot-go{display:flex;flex-wrap:wrap;gap:8px 28px;font:600 16px/1.4 var(--ui)}.shot-go span{color:#d9c39a}
 .film blockquote{margin:26px 0 14px;padding:0;border:0;font:italic 400 clamp(21px,1.9vw,30px)/1.4 var(--body);color:#fff3d8;text-shadow:0 2px 14px #000}
